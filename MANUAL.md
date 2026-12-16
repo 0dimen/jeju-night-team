@@ -67,7 +67,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe scripts/check_basic_runtime.py --output runtime-check.json
 ```
 
-결과의 `passed`가 `true`면 가상 자료 기본 실행 점검을 통과한 것이다. 실제 자료 활용·전체 Windows 호환·센터 최종 시연 완료를 뜻하지 않는다. 실패하면 결과 파일과 실패한 명령을 채원에게 전달한다. 키 값·실제 제보는 보내지 않는다. Linux에서는 마지막 명령의 Python 경로를 `.venv/bin/python`으로 바꾼다.
+결과의 `passed`가 `true`면 가상 자료 기본 실행 점검을 통과한 것이다. 실제 자료 활용·전체 Windows 호환·센터 최종 시연 완료를 뜻하지 않는다. 실패하면 결과 파일과 실패한 명령을 개발 담당자에게 전달한다. 키 값·실제 제보는 보내지 않는다. Linux에서는 마지막 명령의 Python 경로를 `.venv/bin/python`으로 바꾼다.
 
 ## 경로 파일과 제보 미리보기
 
